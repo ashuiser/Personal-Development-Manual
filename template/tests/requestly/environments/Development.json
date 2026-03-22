@@ -1,0 +1,11 @@
+{
+  "name": "Development",
+  "variables": {
+    "base_url": {
+      "value": "localhost:8000",
+      "type": "string",
+      "id": "e7744c33-9eb2-4862-99d5-8e79df8f6b30",
+      "isSecret": false
+    }
+  }
+}
